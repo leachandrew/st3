@@ -438,7 +438,7 @@ ggsave(plot=oil_sands,filename = "st3_oil_sands_prod.png",width=12,height=6,dpi=
 
 ```{r all_crude, fig.width=14,fig.height=7,dpi=300}
 all_crude_short
-ggsave(plot=all_crude_short,filename = "st3_oil_prod_short.png",width=16,height=7,dpi=300,bg="white")
+ggsave(plot=all_crude_short,filename = "st3_oil_prod_short.png",width=10,height=6,dpi=300,bg="white")
 ```
 [Click here for high-resolution image](st3_oil_prod_short.png)
 
@@ -448,7 +448,7 @@ ggsave(plot=all_crude_short,filename = "st3_oil_prod_short.png",width=16,height=
 all_crude
 #save(all_crude,file="../ab_budget/st3_prod.gph")
 
-ggsave(plot=all_crude,filename = "st3_oil_prod.png",width=16,height=7,dpi=300,bg="white")
+ggsave(plot=all_crude,filename = "st3_oil_prod.png",width=13,height=6,dpi=300,bg="white")
 ```
 [Click here for high-resolution image](st3_oil_prod.png)
 
